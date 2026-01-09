@@ -1,0 +1,7 @@
+{
+  "name": "Lovely Collage AI",
+  "description": "An AI-powered application that creates artistic and beautiful collages from your photos using Gemini's image editing capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
